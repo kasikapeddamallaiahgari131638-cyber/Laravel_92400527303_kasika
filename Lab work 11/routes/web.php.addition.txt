@@ -1,0 +1,4 @@
+use App\Http\Controllers\ImageUploadController;
+
+Route::get('/uploads', [ImageUploadController::class, 'index'])->name('uploads.index');
+Route::post('/uploads', [ImageUploadController::class, 'store'])->name('uploads.store');
