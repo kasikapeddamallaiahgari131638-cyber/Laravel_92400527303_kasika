@@ -1,0 +1,16 @@
+Install Laravel Breeze authentication scaffolding:
+
+composer require laravel/breeze --dev
+php artisan breeze:install
+npm install
+npm run build
+php artisan migrate
+
+Run:
+php artisan serve
+
+Open /register and /login.
+
+This program uses Laravel Breeze's generated registration, login,
+dashboard and logout routes/views. The exact installation prompts
+may vary by Laravel version.
