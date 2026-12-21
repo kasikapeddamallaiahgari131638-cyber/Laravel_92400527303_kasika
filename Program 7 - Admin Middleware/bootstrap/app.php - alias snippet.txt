@@ -1,0 +1,9 @@
+use App\Http\Middleware\AdminMiddleware;
+use Illuminate\Foundation\Configuration\Middleware;
+
+// Add inside the existing application configuration chain:
+->withMiddleware(function (Middleware $middleware) {
+    $middleware->alias([
+        'admin' => AdminMiddleware::class,
+    ]);
+})
