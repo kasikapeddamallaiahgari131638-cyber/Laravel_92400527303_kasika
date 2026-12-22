@@ -1,0 +1,3 @@
+If routes/api.php is missing, run: php artisan install:api
+Then run: php artisan serve
+Test: GET http://127.0.0.1:8000/api/products
