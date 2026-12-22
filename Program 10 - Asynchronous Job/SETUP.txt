@@ -1,0 +1,10 @@
+Set QUEUE_CONNECTION=database in .env.
+Run:
+php artisan make:queue-table
+php artisan migrate
+php artisan serve
+
+In another terminal run:
+php artisan queue:work
+
+Visit /dispatch-job. The worker creates storage/app/task.txt.
