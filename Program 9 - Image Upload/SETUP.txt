@@ -1,0 +1,2 @@
+Run: php artisan storage:link
+Uploaded files are stored in storage/app/public/images.
