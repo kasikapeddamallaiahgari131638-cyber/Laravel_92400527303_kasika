@@ -1,0 +1,8 @@
+Cache registered routes:
+php artisan route:cache
+
+Clear the route cache:
+php artisan route:clear
+
+List routes:
+php artisan route:list
